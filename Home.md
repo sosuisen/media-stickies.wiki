@@ -1,3 +1,3 @@
 Welcome to the media-stickies wiki!
 
-- Security ([ja](https://github.com/canal874/media-stickies/wiki/Security)/en)
+- Security (en/[ja](https://github.com/canal874/media-stickies/wiki/Security))
