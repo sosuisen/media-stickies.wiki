@@ -1,0 +1,1 @@
+[Media Stickies - 存在するセキュリティリスクと対策、検証方法](https://docs.google.com/spreadsheets/d/e/2PACX-1vR2CvjLcp7-LHAFDMgDrrFjbeAshweBO5n0XR3_PrfcHZMknOQw6H3l5xjTnaoKZ02VfUM4lmXCfzsL/pubhtml)
